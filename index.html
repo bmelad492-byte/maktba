@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FturCafine</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Cairo',sans-serif;background:#f4f1ea}
+header{background:#3e2f1c;color:white;padding:20px;text-align:center}
+nav{background:#5a4228;padding:12px;text-align:center}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:600}
+.hero{background:url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') center/cover;height:320px;display:flex;align-items:center;justify-content:center;color:white;font-size:42px;font-weight:800}
+.container{padding:40px}
+.category{background:white;padding:30px;border-radius:16px;margin-bottom:40px;box-shadow:0 6px 20px rgba(0,0,0,0.08)}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;margin-top:20px}
+.book{background:#fafafa;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
+.book img{width:100%;height:300px;object-fit:cover}
+.book-content{padding:15px}
+.price{color:#1b8a3a;font-weight:700}
+.old-price{text-decoration:line-through;color:#999;font-size:14px}
+.badge{background:#ffcc00;padding:4px 8px;border-radius:6px;font-size:12px}
+.summary{font-size:14px;margin-top:8px}
+.benefit{background:#eef8ee;padding:8px;border-radius:8px;margin-top:8px;font-size:13px}
+
+/* pdf */
+.pdf-list li{background:#fff;padding:12px;border-radius:8px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+
+/* competition button */
+.comp-btn{background:#5a4228;color:white;border:none;padding:14px 24px;border-radius:10px;font-size:16px;cursor:pointer}
+
+/* competition page */
+#competitionPage{display:none;padding:40px;background:linear-gradient(135deg,#5a4228,#3e2f1c);min-height:100vh;color:white}
+.form-card{max-width:800px;margin:auto;background:white;color:black;padding:35px;border-radius:18px;box-shadow:0 10px 35px rgba(0,0,0,0.3)}
+.question{margin-bottom:22px}
+input,select,textarea{width:100%;padding:10px;margin-top:8px;border-radius:8px;border:1px solid #ccc;font-family:Cairo}
+textarea{min-height:80px}
+.submit-btn{background:#1b8a3a;color:white;border:none;padding:14px;border-radius:10px;width:100%;font-size:16px;cursor:pointer}
+.back-btn{margin-top:20px;background:#444;color:white;border:none;padding:10px 18px;border-radius:8px}
+
+footer{background:#3e2f1c;color:white;text-align:center;padding:20px;margin-top:40px}
+.whatsapp{position:fixed;bottom:20px;left:20px;background:#25d366;color:white;padding:15px;border-radius:50%;font-size:22px;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+<h1>FuturCafine
+</h1>
+<p>أفضل كتب الشباب والتنمية الذاتية</p>
+</header>
+
+<nav>
+<a href="#money">المال والثراء</a>
+<a href="#self">تطوير الذات</a>
+<a href="#business">البزنس</a>
+<a href="#pdf">كتب PDF</a>
+<a href="#competition">فضفضه</a>
+</nav>
+
+<div class="hero">اقرأ... وغيّر حياتك</div>
+
+<div id="mainSite" class="container">
+
+<!-- المال والثراء -->
+<div class="category" id="money">
+<h2>💰 قسم المال والثراء</h2>
+<div class="books">
+
+<div class="book">
+<img src="img.jpej.rich dad.jpeg">
+<div class="book-content">
+<span class="badge">خصم 35%</span>
+<h3>الأب الغني والأب الفقير</h3>
+<div><span class="price">250 جنيه</span> <span class="old-price">300</span></div>
+<p class="summary">كتاب يشرح الفرق بين عقلية الأغنياء والفقراء.</p>
+<div class="benefit">الفائدة: فهم أساسيات الاستثمار.</div>
+</div>
+</div>
+
+<div class="book">
+<img src="img.jpej.asrar akl.jpeg">
+<div class="book-content">
+<span class="badge">خصم 30%</span>
+<h3>أسرار عقل المليونير</h3>
+<div><span class="price">200 جنيه</span> <span class="old-price">250</span></div>
+<p class="summary">يعلمك كيف يفكر الأغنياء.</p>
+<div class="benefit">الفائدة: تغيير العقلية المالية.</div>
+</div>
+</div>
+
+<div class="book">
+<img src="img.jpej.fkr and sray.jpeg">
+<div class="book-content">
+<span class="badge">خصم 40%</span>
+<h3>فكر وازدد ثراء</h3>
+<div><span class="price">200 جنيه</span> <span class="old-price">250</span></div>
+<p class="summary">كتاب كلاسيكي عن تحقيق الثروة.</p>
+<div class="benefit">الفائدة: بناء عقلية النجاح.</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- تطوير الذات -->
+<div class="category" id="self">
+<h2>🧠 قسم تطوير الذات</h2>
+<div class="books">
+
+<div class="book">
+<img src="img.jpej.al adat al zarey.jpeg">
+<div class="book-content">
+<span class="badge">خصم 30%</span>
+<h3>العادات الذرية</h3>
+<div><span class="price">300 جنيه</span> <span class="old-price">400</span></div>
+<p class="summary">كيف تبني عادات صغيرة تغير حياتك.</p>
+<div class="benefit">الفائدة: بناء نظام عادات ناجح.</div>
+</div>
+</div>
+
+<div class="book">
+<img src="img.jpej.ko al adat.jpeg">
+<div class="book-content">
+<span class="badge">خصم 25%</span>
+<h3>قوة العادات</h3>
+<div><span class="price">230 جنيه</span> <span class="old-price">280</span></div>
+<p class="summary">يفسر لماذا نكرر العادات.</p>
+<div class="benefit">الفائدة: تغيير السلوك.</div>
+</div>
+</div>
+
+<div class="book">
+<img src="img.jpej.fn al mbla.jpeg">
+<div class="book-content">
+<span class="badge">خصم 30%</span>
+<h3>فن اللامبالاة</h3>
+<div><span class="price">270 جنيه</span> <span class="old-price">350</span></div>
+<p class="summary">كيف تركز على المهم.</p>
+<div class="benefit">الفائدة: تقليل التوتر.</div>
+</div>
+</div>
+
+<div class="book">
+<img src="img.jpej.ko al an.jpeg">
+<div class="book-content">
+<span class="badge">خصم 30%</span>
+<h3>قوة الآن</h3>
+<div><span class="price">200 جنيه</span> <span class="old-price">270</span></div>
+<p class="summary">كتاب عن السلام الداخلي.</p>
+<div class="benefit">الفائدة: صفاء الذهن.</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- البزنس -->
+<div class="category" id="business">
+<h2>📈 قسم البزنس وريادة الأعمال</h2>
+<div class="books">
+
+<div class="book">
+<img src="img.jpej.abda lmaza.jpeg">
+<div class="book-content">
+<span class="badge">خصم 35%</span>
+<h3>ابدأ لماذا</h3>
+<div><span class="price">200 جنيه</span> <span class="old-price">250</span></div>
+<p class="summary">سر الشركات الناجحة.</p>
+<div class="benefit">الفائدة: بناء مشروع قوي.</div>
+</div>
+</div>
+
+<div class="book">
+<img src="img.jpej.zero to one.jpeg">
+<div class="book-content">
+<span class="badge">خصم 30%</span>
+<h3>من الصفر إلى واحد</h3>
+<div><span class="price">150 جنيه</span> <span class="old-price">200</span></div>
+<p class="summary">عن الابتكار وبناء الشركات.</p>
+<div class="benefit">الفائدة: التفكير كرائد أعمال.</div>
+</div>
+</div>
+
+<div class="book">
+<img src="img.jpej.4 saat.jpeg">
+<div class="book-content">
+<span class="badge">خصم 35%</span>
+<h3>أسبوع العمل 4 ساعات</h3>
+<div><span class="price">150 جنيه</span> <span class="old-price">200</span></div>
+<p class="summary">كيف تبني دخل مع حرية الوقت.</p>
+<div class="benefit">الفائدة: بناء دخل ذكي.</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- pdf -->
+<div class="category" id="pdf">
+<h2>📚 كتب PDF بسعر أرخص</h2>
+<ul class="pdf-list">
+<li>الأب الغني والأب الفقير 150 — pdf </li>
+<li>العادات الذرية 150 — pdf </li>
+<li>أسرار عقل المليونير 150 — pdf </li>
+<li>فن اللامبالاة 150 — pdf </li>
+</ul>
+</div>
+
+<!-- competition -->
+<div class="category" id="competition">
+<h2>🏆 يلا نفضفض</h2>
+<p>اقرأ كتاب من الموقع وشارك تجربتك</p>
+<button class="comp-btn" onclick="openCompetition()">تجربتك مع FuturCafine</button>
+</div>
+
+</div>
+
+<!-- competition page -->
+<div id="competitionPage">
+<div class="form-card">
+<h2 style="text-align:center">احكي لنا تجربتك مع الكتاب او الموقع!</h2>
+
+<div class="question">
+<label>1️⃣ قرأت أي كتاب من الموقع؟</label>
+<select>
+<option>الأب الغني والأب الفقير</option>
+<option>أسرار عقل المليونير</option>
+<option>فكر وازدد ثراء</option>
+<option>العادات الذرية</option>
+<option>قوة العادات</option>
+<option>فن اللامبالاة</option>
+<option>قوة الآن</option>
+<option>ابدأ لماذا</option>
+<option>من الصفر إلى واحد</option>
+<option>أسبوع العمل 4 ساعات</option>
+</select>
+</div>
+
+<div class="question"><label>2️⃣ ما رأيك في الكتاب؟</label><textarea></textarea></div>
+<div class="question"><label>3️⃣ ما أهم فكرة تعلمتها؟</label><textarea></textarea></div>
+<div class="question"><label>4️⃣ ما الفائدة التي خرجت بها؟</label><textarea></textarea></div>
+<div class="question"><label>5️⃣ هل تنصح الآخرين به؟ ولماذا؟</label><textarea></textarea></div>
+<div class="question"><label>6️⃣ ما أفضل جزء في الكتاب؟</label><textarea></textarea></div>
+<div class="question"><label>7️⃣ ما الشيء الذي غير تفكيرك؟</label><textarea></textarea></div>
+<div class="question"><label>8️⃣ هل طبقت فكرة من الكتاب؟</label><textarea></textarea></div>
+<div class="question"><label>9️⃣ كيف كانت تجربتك مع موقع دوبامكافيبن؟</label><textarea></textarea></div>
+<div class="question"><label>🔟 ماذا تقترح لتحسين الموقع؟</label><textarea></textarea></div>
+
+<button class="submit-btn">إرسال المشاركة</button>
+
+<div style="text-align:center">
+<button class="back-btn" onclick="backToSite()">العودة للموقع</button>
+</div>
+</div>
+</div>
+
+<a class="whatsapp" href="https://wa.me/201204780966">💬</a>
+
+<footer>
+<p>© 2026 SuturCafine</p>
+</footer>
+<link rel="stylesheet" href="script.js">
+
+      </body>
+      </html>
